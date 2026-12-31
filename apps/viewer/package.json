@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vp dev",
-    "build": "tsc -b && vp build",
+    "build": "tsc -b && vp build && cp dist/index.html dist/404.html",
     "test": "vp test run",
     "lint": "vp lint",
     "typecheck": "tsc -b --noEmit",
